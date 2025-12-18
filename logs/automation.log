@@ -1,0 +1,483 @@
+2025-11-15 11:08:22 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2025-11-15 11:08:22 INFO  AutomationLog - Starting Sauce Labs Login Test
+2025-11-15 11:08:23 INFO  AutomationLog - Entering username
+2025-11-15 11:08:25 INFO  AutomationLog - Entering password
+2025-11-15 11:08:26 INFO  AutomationLog - Clicking login button
+2025-11-15 11:08:30 INFO  AutomationLog - Login successful
+2025-11-15 11:08:30 INFO  AutomationLog - Browser closed
+2025-11-15 11:18:43 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-15 11:18:55 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2025-11-15 11:18:55 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2025-11-15 11:18:55 INFO  AutomationLog - Starting Sauce Labs Login Test
+2025-11-15 11:18:56 INFO  AutomationLog - Entering username
+2025-11-15 11:18:58 INFO  AutomationLog - Entering password
+2025-11-15 11:18:59 INFO  AutomationLog - Clicking login button
+2025-11-15 11:19:03 ERROR AutomationLog - Test failed: loginTest
+2025-11-15 11:19:03 INFO  AutomationLog - Browser closed
+2025-11-15 11:19:04 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-15 12:48:35 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-15 12:49:13 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-15 12:49:13 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2025-11-15 12:49:13 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2025-11-15 12:49:14 INFO  AutomationLog - Starting Sauce Labs Login Test
+2025-11-15 12:49:17 INFO  AutomationLog - Entering username
+2025-11-15 12:49:18 INFO  AutomationLog - Entering password
+2025-11-15 12:49:19 INFO  AutomationLog - Clicking login button
+2025-11-15 12:49:22 ERROR AutomationLog - Test failed: loginTest
+2025-11-15 12:49:27 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2025-11-15 12:49:27 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2025-11-15 12:49:27 INFO  AutomationLog - Starting Sauce Labs Login Test
+2025-11-15 12:49:32 INFO  AutomationLog - Entering username
+2025-11-15 12:49:35 INFO  AutomationLog - Entering password
+2025-11-15 12:49:36 INFO  AutomationLog - Clicking login button
+2025-11-15 12:49:36 INFO  AutomationLog - Login successful
+2025-11-15 12:49:39 INFO  AutomationLog - Browser closed
+2025-11-15 12:49:42 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-15 12:49:42 INFO  AutomationLog - Browser closed
+2025-11-15 12:49:44 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-15 12:50:34 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-15 12:50:51 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2025-11-15 12:50:51 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2025-11-15 12:50:51 INFO  AutomationLog - Starting Sauce Labs Login Test
+2025-11-15 12:50:55 INFO  AutomationLog - Entering username
+2025-11-15 12:50:55 INFO  AutomationLog - Entering password
+2025-11-15 12:50:55 INFO  AutomationLog - Clicking login button
+2025-11-15 12:50:55 INFO  AutomationLog - Login successful
+2025-11-15 12:50:58 INFO  AutomationLog - Browser closed
+2025-11-15 12:51:00 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-15 12:51:22 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-15 12:51:43 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2025-11-15 12:51:43 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2025-11-15 12:51:43 INFO  AutomationLog - Starting Sauce Labs Login Test
+2025-11-15 12:51:46 INFO  AutomationLog - Entering username
+2025-11-15 12:51:46 INFO  AutomationLog - Entering password
+2025-11-15 12:51:46 INFO  AutomationLog - Clicking login button
+2025-11-15 12:51:47 ERROR AutomationLog - Test failed: loginTest
+2025-11-15 12:51:50 INFO  AutomationLog - Browser closed
+2025-11-15 12:51:52 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-24 17:44:04 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-24 17:44:10 INFO  AutomationLog - Navigated to URL: https://www.saucedemo.com/
+2025-11-24 17:44:10 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2025-11-24 17:44:10 INFO  AutomationLog - Starting Sauce Labs Login Test
+2025-11-24 17:44:11 INFO  AutomationLog - Entering username
+2025-11-24 17:44:12 INFO  AutomationLog - Entering password
+2025-11-24 17:44:12 INFO  AutomationLog - Clicking login button
+2025-11-24 17:44:13 ERROR AutomationLog - Test failed: loginTest
+2025-11-24 17:44:14 INFO  AutomationLog - Browser closed
+2025-11-24 17:44:16 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-24 18:47:20 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-24 18:47:40 INFO  AutomationLog - Navigated to URL: https://demoqa.com/automation-practice-form
+2025-11-24 18:47:40 INFO  AutomationLog - ===== Starting Test: formTest =====
+2025-11-24 18:47:40 INFO  AutomationLog - Starting Student Registration Form Test
+2025-11-24 18:47:40 ERROR AutomationLog - Test failed: formTest
+2025-11-24 18:47:42 INFO  AutomationLog - Browser closed
+2025-11-24 18:47:43 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-24 18:48:17 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-24 18:48:39 INFO  AutomationLog - Navigated to URL: https://demoqa.com/automation-practice-form
+2025-11-24 18:48:39 INFO  AutomationLog - ===== Starting Test: formTest =====
+2025-11-24 18:48:39 INFO  AutomationLog - Starting Student Registration Form Test
+2025-11-24 18:48:41 ERROR AutomationLog - Test failed: formTest
+2025-11-24 18:48:41 INFO  AutomationLog - Browser closed
+2025-11-24 18:48:42 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-24 18:49:10 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-24 18:49:41 INFO  AutomationLog - Navigated to URL: https://demoqa.com/automation-practice-form
+2025-11-24 18:49:41 INFO  AutomationLog - ===== Starting Test: formTest =====
+2025-11-24 18:49:41 INFO  AutomationLog - Starting Student Registration Form Test
+2025-11-24 18:49:42 ERROR AutomationLog - Test failed: formTest
+2025-11-24 18:49:43 INFO  AutomationLog - Browser closed
+2025-11-24 18:49:43 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-24 18:55:44 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-24 18:55:52 INFO  AutomationLog - Navigated to URL: https://demoqa.com/automation-practice-form
+2025-11-24 18:55:52 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2025-11-24 18:55:52 INFO  AutomationLog - Starting Sauce Labs Login Test
+2025-11-24 18:55:54 INFO  AutomationLog - Entering username
+2025-11-24 18:56:30 ERROR AutomationLog - Test failed: loginTest
+2025-11-24 18:56:30 INFO  AutomationLog - Browser closed
+2025-11-24 18:56:31 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-24 18:57:00 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-24 18:57:05 INFO  AutomationLog - Navigated to URL: https://demoqa.com/automation-practice-form
+2025-11-24 18:57:05 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2025-11-24 18:57:05 INFO  AutomationLog - Starting Sauce Labs Login Test
+2025-11-24 18:57:06 INFO  AutomationLog - Entering username
+2025-11-24 18:57:13 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-24 19:00:04 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-24 19:00:14 INFO  AutomationLog - Navigated to URL: https://demoqa.com/automation-practice-form
+2025-11-24 19:00:14 INFO  AutomationLog - ===== Starting Test: formTest =====
+2025-11-24 19:00:14 INFO  AutomationLog - Starting Student Registration Form Test
+2025-11-24 19:00:15 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-24 19:00:28 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-24 19:00:33 INFO  AutomationLog - Navigated to URL: https://demoqa.com/automation-practice-form
+2025-11-24 19:00:33 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2025-11-24 19:00:33 INFO  AutomationLog - Starting Sauce Labs Login Test
+2025-11-24 19:00:35 INFO  AutomationLog - Entering username
+2025-11-24 19:00:37 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-24 19:00:46 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-24 19:00:54 INFO  AutomationLog - Navigated to URL: https://demoqa.com/automation-practice-form
+2025-11-24 19:00:55 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2025-11-24 19:00:55 INFO  AutomationLog - Starting Sauce Labs Login Test
+2025-11-24 19:00:57 INFO  AutomationLog - Entering username
+2025-11-24 19:00:58 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-24 19:02:42 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-24 19:03:02 INFO  AutomationLog - Navigated to URL: https://demoqa.com/automation-practice-form
+2025-11-24 19:03:02 INFO  AutomationLog - ===== Starting Test: loginTest =====
+2025-11-24 19:03:02 INFO  AutomationLog - Starting Sauce Labs Login Test
+2025-11-24 19:03:04 INFO  AutomationLog - Entering username
+2025-11-24 19:03:15 ERROR AutomationLog - Test failed: loginTest
+2025-11-24 19:03:16 INFO  AutomationLog - Browser closed
+2025-11-24 19:03:17 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-25 10:54:50 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-25 10:55:00 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-25 10:55:00 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-25 10:55:00 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-25 10:55:00 INFO  AutomationLog - Entering first name
+2025-11-25 10:55:01 INFO  AutomationLog - Entering last name
+2025-11-25 10:55:01 INFO  AutomationLog - Clicking login button
+2025-11-25 10:55:01 INFO  AutomationLog - Clicking login PM button
+2025-11-25 10:55:04 ERROR AutomationLog - Test failed: Demo
+2025-11-25 10:55:05 INFO  AutomationLog - Browser closed
+2025-11-25 10:55:05 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-25 10:57:14 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-25 10:57:21 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-25 10:57:21 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-25 10:57:21 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-25 10:57:21 INFO  AutomationLog - Entering first name
+2025-11-25 10:57:21 INFO  AutomationLog - Entering last name
+2025-11-25 10:57:22 INFO  AutomationLog - Clicking login button
+2025-11-25 10:57:22 INFO  AutomationLog - Clicking login PM button
+2025-11-25 10:57:25 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-25 10:57:36 ERROR AutomationLog - Test failed: Demo
+2025-11-25 10:57:37 INFO  AutomationLog - Browser closed
+2025-11-25 10:57:37 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-25 11:04:16 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-25 11:04:24 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-25 11:04:24 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-25 11:04:24 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-25 11:04:24 INFO  AutomationLog - Entering first name
+2025-11-25 11:04:25 INFO  AutomationLog - Entering last name
+2025-11-25 11:04:25 INFO  AutomationLog - Clicking login button
+2025-11-25 11:04:25 INFO  AutomationLog - Clicking login PM button
+2025-11-25 11:04:29 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-25 11:04:33 INFO  AutomationLog - Browser closed
+2025-11-25 11:04:34 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-25 11:05:43 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-25 11:05:49 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-25 11:05:49 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-25 11:05:49 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-25 11:05:49 INFO  AutomationLog - Entering first name
+2025-11-25 11:05:50 INFO  AutomationLog - Entering last name
+2025-11-25 11:05:50 INFO  AutomationLog - Clicking login button
+2025-11-25 11:05:50 INFO  AutomationLog - Clicking login PM button
+2025-11-25 11:05:55 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-25 11:05:58 INFO  AutomationLog - Browser closed
+2025-11-25 11:05:59 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-25 11:07:32 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-25 11:07:38 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-25 11:07:38 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-25 11:07:38 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-25 11:07:38 INFO  AutomationLog - Entering first name
+2025-11-25 11:07:39 INFO  AutomationLog - Entering last name
+2025-11-25 11:07:39 INFO  AutomationLog - Clicking login button
+2025-11-25 11:07:49 INFO  AutomationLog - Clicking login PM button
+2025-11-25 11:07:50 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-25 11:08:00 INFO  AutomationLog - Browser closed
+2025-11-25 11:08:00 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-25 11:08:21 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-25 11:08:27 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-25 11:08:27 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-25 11:08:27 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-25 11:08:27 INFO  AutomationLog - Entering first name
+2025-11-25 11:08:28 INFO  AutomationLog - Entering last name
+2025-11-25 11:08:28 INFO  AutomationLog - Clicking login button
+2025-11-25 11:08:38 INFO  AutomationLog - Clicking login PM button
+2025-11-25 11:08:40 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-25 11:08:54 INFO  AutomationLog - Browser closed
+2025-11-25 11:08:54 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-26 15:22:08 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-26 15:22:18 INFO  AutomationLog - Navigated to URL: https://www.amazon.in/
+2025-11-26 15:22:18 INFO  AutomationLog - ===== Starting Test: Amazon =====
+2025-11-26 15:22:18 INFO  AutomationLog - login amazon
+2025-11-26 15:22:18 INFO  AutomationLog -  first name
+2025-11-26 15:22:22 INFO  AutomationLog - Browser closed
+2025-11-26 15:22:22 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-27 08:57:41 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-27 08:57:50 INFO  AutomationLog - Navigated to URL: https://www.amazon.in/
+2025-11-27 08:57:50 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-27 08:57:50 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-27 08:57:50 INFO  AutomationLog - Entering first name
+2025-11-27 08:57:51 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-27 08:58:43 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-27 08:58:50 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-27 08:58:51 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-27 08:58:51 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-27 08:58:51 INFO  AutomationLog - Entering first name
+2025-11-27 08:58:51 INFO  AutomationLog - Entering last name
+2025-11-27 08:58:52 INFO  AutomationLog - Clicking login button
+2025-11-27 08:59:02 INFO  AutomationLog - Clicking login PM button
+2025-11-27 08:59:03 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-27 08:59:27 ERROR AutomationLog - Test failed: Demo
+2025-11-27 08:59:28 INFO  AutomationLog - Browser closed
+2025-11-27 08:59:28 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-27 09:00:26 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-27 09:00:32 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-27 09:00:32 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-27 09:00:32 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-27 09:00:32 INFO  AutomationLog - Entering first name
+2025-11-27 09:00:32 INFO  AutomationLog - Entering last name
+2025-11-27 09:00:32 INFO  AutomationLog - Clicking login button
+2025-11-27 09:00:43 INFO  AutomationLog - Clicking login PM button
+2025-11-27 09:00:44 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-27 09:01:09 ERROR AutomationLog - Test failed: Demo
+2025-11-27 09:01:09 INFO  AutomationLog - Browser closed
+2025-11-27 09:01:10 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-27 09:06:17 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-27 09:06:22 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-27 09:06:22 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-27 09:06:22 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-27 09:06:22 INFO  AutomationLog - Entering first name
+2025-11-27 09:06:25 INFO  AutomationLog - Entering last name
+2025-11-27 09:06:26 INFO  AutomationLog - Clicking login button
+2025-11-27 09:06:36 INFO  AutomationLog - Clicking login PM button
+2025-11-27 09:06:38 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-27 09:07:02 ERROR AutomationLog - Test failed: Demo
+2025-11-27 09:07:02 INFO  AutomationLog - Browser closed
+2025-11-27 09:07:03 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-27 09:08:06 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-27 09:08:14 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-27 09:08:14 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-27 09:08:14 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-27 09:08:14 INFO  AutomationLog - Entering first name
+2025-11-27 09:08:15 INFO  AutomationLog - Entering last name
+2025-11-27 09:08:15 INFO  AutomationLog - Clicking login button
+2025-11-27 09:08:25 INFO  AutomationLog - Clicking login PM button
+2025-11-27 09:08:27 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-27 09:08:52 ERROR AutomationLog - Test failed: Demo
+2025-11-27 09:08:54 INFO  AutomationLog - Browser closed
+2025-11-27 09:08:55 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-27 09:11:59 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-27 09:12:06 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-27 09:12:06 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-27 09:12:06 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-27 09:12:06 INFO  AutomationLog - Entering first name
+2025-11-27 09:12:07 INFO  AutomationLog - Entering last name
+2025-11-27 09:12:07 INFO  AutomationLog - Clicking login button
+2025-11-27 09:12:19 INFO  AutomationLog - Clicking login PM button
+2025-11-27 09:12:20 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-27 09:12:49 ERROR AutomationLog - Test failed: Demo
+2025-11-27 09:12:49 INFO  AutomationLog - Browser closed
+2025-11-27 09:12:50 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-27 09:14:28 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-27 09:14:35 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-27 09:14:35 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-27 09:14:35 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-27 09:14:35 INFO  AutomationLog - Entering first name
+2025-11-27 09:14:37 INFO  AutomationLog - Entering last name
+2025-11-27 09:14:37 INFO  AutomationLog - Clicking login button
+2025-11-27 09:14:47 INFO  AutomationLog - Clicking login PM button
+2025-11-27 09:14:48 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-27 09:15:17 ERROR AutomationLog - Test failed: Demo
+2025-11-27 09:15:17 INFO  AutomationLog - Browser closed
+2025-11-27 09:15:18 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-27 09:16:21 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-27 09:16:27 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-27 09:16:27 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-27 09:16:27 ERROR AutomationLog - Test failed: Demo
+2025-11-27 09:16:28 INFO  AutomationLog - Browser closed
+2025-11-27 09:16:28 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-27 09:17:20 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-27 09:17:26 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-27 09:17:26 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-27 09:17:26 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-27 09:17:26 INFO  AutomationLog - Entering first name
+2025-11-27 09:17:27 INFO  AutomationLog - Entering last name
+2025-11-27 09:17:27 INFO  AutomationLog - Clicking login button
+2025-11-27 09:17:37 INFO  AutomationLog - Clicking login PM button
+2025-11-27 09:17:39 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-27 09:18:08 ERROR AutomationLog - Test failed: Demo
+2025-11-27 09:18:08 INFO  AutomationLog - Browser closed
+2025-11-27 09:18:09 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-27 09:22:46 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-27 09:22:53 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-27 09:22:53 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-27 09:22:53 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-27 09:22:53 INFO  AutomationLog - Entering first name
+2025-11-27 09:22:56 INFO  AutomationLog - Entering last name
+2025-11-27 09:22:56 INFO  AutomationLog - Clicking login button
+2025-11-27 09:23:07 INFO  AutomationLog - Clicking login PM button
+2025-11-27 09:23:08 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-27 09:23:26 ERROR AutomationLog - Test failed: Demo
+2025-11-27 09:23:27 INFO  AutomationLog - Browser closed
+2025-11-27 09:23:28 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-27 09:23:50 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-27 09:23:56 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-27 09:23:56 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-27 09:23:56 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-27 09:23:56 INFO  AutomationLog - Entering first name
+2025-11-27 09:23:56 INFO  AutomationLog - Entering last name
+2025-11-27 09:23:57 INFO  AutomationLog - Clicking login button
+2025-11-27 09:24:07 INFO  AutomationLog - Clicking login PM button
+2025-11-27 09:24:08 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-27 09:24:27 ERROR AutomationLog - Test failed: Demo
+2025-11-27 09:24:27 INFO  AutomationLog - Browser closed
+2025-11-27 09:24:28 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-27 09:27:06 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-27 09:27:15 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-27 09:27:15 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-27 09:27:15 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-27 09:27:15 INFO  AutomationLog - Entering first name
+2025-11-27 09:27:15 INFO  AutomationLog - Entering last name
+2025-11-27 09:27:16 INFO  AutomationLog - Clicking login button
+2025-11-27 09:27:26 INFO  AutomationLog - Clicking login PM button
+2025-11-27 09:27:27 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-27 09:27:47 INFO  AutomationLog - Browser closed
+2025-11-27 09:27:47 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-27 09:28:09 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-27 09:28:15 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-27 09:28:15 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-27 09:28:15 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-27 09:28:15 INFO  AutomationLog - Entering first name
+2025-11-27 09:28:16 INFO  AutomationLog - Entering last name
+2025-11-27 09:28:16 INFO  AutomationLog - Clicking login button
+2025-11-27 09:28:26 INFO  AutomationLog - Clicking login PM button
+2025-11-27 09:28:28 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-11-27 09:28:53 INFO  AutomationLog - Browser closed
+2025-11-27 09:28:54 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-28 16:38:43 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-28 16:38:49 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-28 16:38:49 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-28 16:38:49 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-28 16:38:49 INFO  AutomationLog - Entering first name
+2025-11-28 16:38:59 ERROR AutomationLog - Test failed: Demo
+2025-11-28 16:39:00 INFO  AutomationLog - Browser closed
+2025-11-28 16:39:01 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-28 16:44:57 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-28 16:45:01 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-28 16:45:01 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-28 16:45:01 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-28 16:45:01 INFO  AutomationLog - Entering first name
+2025-11-28 16:45:11 ERROR AutomationLog - Test failed: Demo
+2025-11-28 16:45:13 INFO  AutomationLog - Browser closed
+2025-11-28 16:45:14 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-28 16:53:32 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-28 16:53:36 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-28 16:53:36 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-28 16:53:36 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-28 16:53:36 INFO  AutomationLog - Entering first name
+2025-11-28 16:53:47 ERROR AutomationLog - Test failed: Demo
+2025-11-28 16:53:49 INFO  AutomationLog - Browser closed
+2025-11-28 16:53:50 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-11-28 17:10:44 INFO  AutomationLog - ===== Test Suite Started =====
+2025-11-28 17:10:48 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-11-28 17:10:48 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-11-28 17:10:48 INFO  AutomationLog - Starting Orangesource Login Test
+2025-11-28 17:10:48 INFO  AutomationLog - Entering first name
+2025-11-28 17:10:59 ERROR AutomationLog - Test failed: Demo
+2025-11-28 17:11:01 INFO  AutomationLog - Browser closed
+2025-11-28 17:11:01 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-12-03 22:57:58 INFO  AutomationLog - ===== Test Suite Started =====
+2025-12-03 22:58:06 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-12-03 22:58:06 INFO  AutomationLog - ===== Starting Test: DropdownSauce =====
+2025-12-03 22:58:06 INFO  AutomationLog - Starting Orangesource Login Test
+2025-12-03 22:58:06 INFO  AutomationLog - Entering first name
+2025-12-03 22:58:07 INFO  AutomationLog - Entering Password name
+2025-12-03 22:58:07 INFO  AutomationLog - Entering loginbutton 
+2025-12-03 22:58:07 ERROR AutomationLog - Test failed: DropdownSauce
+2025-12-03 22:58:08 INFO  AutomationLog - Browser closed
+2025-12-03 22:58:08 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-12-03 23:00:19 INFO  AutomationLog - ===== Test Suite Started =====
+2025-12-03 23:00:25 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-12-03 23:00:25 INFO  AutomationLog - ===== Starting Test: DropdownSauce =====
+2025-12-03 23:00:25 INFO  AutomationLog - Starting Orangesource Login Test
+2025-12-03 23:00:25 INFO  AutomationLog - Entering first name
+2025-12-03 23:00:26 INFO  AutomationLog - Entering Password name
+2025-12-03 23:00:36 INFO  AutomationLog - Entering loginbutton 
+2025-12-03 23:00:36 ERROR AutomationLog - Test failed: DropdownSauce
+2025-12-03 23:00:37 INFO  AutomationLog - Browser closed
+2025-12-03 23:00:37 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-12-03 23:04:17 INFO  AutomationLog - ===== Test Suite Started =====
+2025-12-03 23:04:27 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-12-03 23:04:27 INFO  AutomationLog - ===== Starting Test: DropdownSauce =====
+2025-12-03 23:04:27 INFO  AutomationLog - Starting Orangesource Login Test
+2025-12-03 23:04:27 INFO  AutomationLog - Entering first name
+2025-12-03 23:04:28 INFO  AutomationLog - Entering Password name
+2025-12-03 23:04:38 INFO  AutomationLog - Entering loginbutton 
+2025-12-03 23:04:39 ERROR AutomationLog - Test failed: DropdownSauce
+2025-12-03 23:04:39 INFO  AutomationLog - Browser closed
+2025-12-03 23:04:39 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-12-08 15:47:28 INFO  AutomationLog - ===== Test Suite Started =====
+2025-12-08 15:47:35 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-12-08 15:47:35 INFO  AutomationLog - ===== Starting Test: DropdownSauce =====
+2025-12-08 15:47:35 INFO  AutomationLog - Starting Orangesource Login Test
+2025-12-08 15:47:35 INFO  AutomationLog - Entering first name
+2025-12-08 15:47:35 INFO  AutomationLog - Entering Password name
+2025-12-08 15:47:46 INFO  AutomationLog - Entering loginbutton 
+2025-12-08 15:47:46 ERROR AutomationLog - Test failed: DropdownSauce
+2025-12-08 15:47:46 INFO  AutomationLog - Browser closed
+2025-12-08 15:47:47 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-12-08 16:09:53 INFO  AutomationLog - ===== Test Suite Started =====
+2025-12-08 16:10:02 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-12-08 16:10:02 INFO  AutomationLog - ===== Starting Test: formTest =====
+2025-12-08 16:10:02 INFO  AutomationLog - Starting Student Registration Form Test
+2025-12-08 16:10:02 INFO  AutomationLog - Entering first name
+2025-12-08 16:10:13 ERROR AutomationLog - Test failed: formTest
+2025-12-08 16:10:13 INFO  AutomationLog - Browser closed
+2025-12-08 16:10:13 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-12-08 16:24:12 INFO  AutomationLog - ===== Test Suite Started =====
+2025-12-08 16:24:19 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-12-08 16:24:19 INFO  AutomationLog - ===== Starting Test: Demo =====
+2025-12-08 16:24:19 INFO  AutomationLog - Starting Orangesource Login Test
+2025-12-08 16:24:19 INFO  AutomationLog - Entering first name
+2025-12-08 16:24:20 INFO  AutomationLog - Entering last name
+2025-12-08 16:24:20 INFO  AutomationLog - Clicking login button
+2025-12-08 16:24:30 INFO  AutomationLog - Clicking login PM button
+2025-12-08 16:24:33 INFO  AutomationLog - Clicking login clickaddbutton 
+2025-12-08 16:25:02 ERROR AutomationLog - Test failed: Demo
+2025-12-08 16:25:03 INFO  AutomationLog - Browser closed
+2025-12-08 16:25:03 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-12-08 22:42:16 INFO  AutomationLog - ===== Test Suite Started =====
+2025-12-08 22:42:39 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-12-08 22:42:39 INFO  AutomationLog - ===== Starting Test: verifyOrangeHRMUserSearch =====
+2025-12-08 22:42:39 INFO  AutomationLog - Starting OrangeHRM User Search Test
+2025-12-08 22:42:39 INFO  AutomationLog - Entering username
+2025-12-08 22:42:42 INFO  AutomationLog - Entering System User
+2025-12-08 22:42:44 ERROR AutomationLog - Test failed: verifyOrangeHRMUserSearch
+2025-12-08 22:42:45 INFO  AutomationLog - Browser closed
+2025-12-08 22:42:46 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-12-08 23:09:20 INFO  AutomationLog - ===== Test Suite Started =====
+2025-12-08 23:09:27 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-12-08 23:09:27 INFO  AutomationLog - ===== Starting Test: twelveeight =====
+2025-12-08 23:09:27 INFO  AutomationLog - Starting Orangesource Login Test
+2025-12-08 23:09:27 INFO  AutomationLog - Entering first name
+2025-12-08 23:09:44 ERROR AutomationLog - Test failed: twelveeight
+2025-12-08 23:09:46 INFO  AutomationLog - Browser closed
+2025-12-08 23:09:47 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-12-08 23:13:26 INFO  AutomationLog - ===== Test Suite Started =====
+2025-12-08 23:13:34 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-12-08 23:13:34 INFO  AutomationLog - ===== Starting Test: twelveeight =====
+2025-12-08 23:13:34 INFO  AutomationLog - Starting Orangesource Login Test
+2025-12-08 23:13:34 INFO  AutomationLog - Entering first name
+2025-12-08 23:13:51 ERROR AutomationLog - Test failed: twelveeight
+2025-12-08 23:13:51 INFO  AutomationLog - Browser closed
+2025-12-08 23:13:52 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-12-08 23:17:04 INFO  AutomationLog - ===== Test Suite Started =====
+2025-12-08 23:17:11 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-12-08 23:17:11 INFO  AutomationLog - ===== Starting Test: twelveeight =====
+2025-12-08 23:17:11 INFO  AutomationLog - Starting Orangesource Login Test
+2025-12-08 23:17:19 INFO  AutomationLog - Browser closed
+2025-12-08 23:17:19 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-12-08 23:17:30 INFO  AutomationLog - ===== Test Suite Started =====
+2025-12-08 23:17:34 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-12-08 23:17:34 INFO  AutomationLog - ===== Starting Test: twelveeight =====
+2025-12-08 23:17:34 INFO  AutomationLog - Starting Orangesource Login Test
+2025-12-08 23:17:45 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-12-08 23:18:31 INFO  AutomationLog - ===== Test Suite Started =====
+2025-12-08 23:18:40 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-12-08 23:18:40 INFO  AutomationLog - ===== Starting Test: twelveeight =====
+2025-12-08 23:18:40 INFO  AutomationLog - Starting Orangesource Login Test
+2025-12-08 23:18:58 INFO  AutomationLog - Browser closed
+2025-12-08 23:18:59 INFO  AutomationLog - ===== Test Suite Finished =====
+2025-12-08 23:19:26 INFO  AutomationLog - ===== Test Suite Started =====
+2025-12-08 23:19:34 INFO  AutomationLog - Navigated to URL: https://opensource-demo.orangehrmlive.com/
+2025-12-08 23:19:34 INFO  AutomationLog - ===== Starting Test: twelveeight =====
+2025-12-08 23:19:34 INFO  AutomationLog - Starting Orangesource Login Test
+2025-12-08 23:20:04 INFO  AutomationLog - Browser closed
+2025-12-08 23:20:05 INFO  AutomationLog - ===== Test Suite Finished =====
